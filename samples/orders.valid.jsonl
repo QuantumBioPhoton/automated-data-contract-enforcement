@@ -1,0 +1,2 @@
+{"order_id":"ORD-1001","sku":"VALVE-34","quantity":1,"currency":"USD","occurred_at":"2026-01-12T14:00:00Z"}
+{"order_id":"ORD-1002","sku":"PIPE-12","quantity":4,"currency":"CAD","occurred_at":"2026-01-12T14:01:00-05:00","customer_reference":null}

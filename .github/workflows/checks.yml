@@ -1,0 +1,23 @@
+name: Repository checks
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ['3.11', '3.12']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Unit and integration tests
+        run: python -m unittest discover -s tests -v
+      - name: Validate producer fixture
+        run: python -m contract_guard validate contracts/order.v1.json samples/orders.valid.jsonl
+      - name: Consumer compatibility gate
+        run: python -m contract_guard compare contracts/order.v1.json contracts/order.v1_1.json

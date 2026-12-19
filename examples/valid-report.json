@@ -1,0 +1,9 @@
+{
+  "contract": "commerce.order-created",
+  "version": "1.0.0",
+  "owner": "commerce-platform",
+  "records": 2,
+  "accepted": 2,
+  "rejected": 0,
+  "violations": []
+}

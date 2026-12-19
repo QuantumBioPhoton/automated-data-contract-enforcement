@@ -1,0 +1,15 @@
+{
+  "contract": "commerce.order-created",
+  "previous": "1.0.0",
+  "candidate": "2.0.0",
+  "backward_compatible": false,
+  "version_policy_passed": true,
+  "migration_required": true,
+  "findings": [
+    {
+      "code": "MINIMUM_TIGHTENED",
+      "path": "$.fields.quantity",
+      "message": "Minimum increased"
+    }
+  ]
+}

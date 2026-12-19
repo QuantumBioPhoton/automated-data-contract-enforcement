@@ -1,0 +1,13 @@
+{
+  "name": "commerce.order-created", "version": "1.0.0",
+  "owner": "commerce-platform", "allow_unknown": false,
+  "keys": ["order_id"],
+  "fields": {
+    "order_id": {"type": "string", "pattern": "ORD-[0-9]{4}"},
+    "sku": {"type": "string", "pattern": "[A-Z0-9-]+"},
+    "quantity": {"type": "integer", "minimum": 1},
+    "currency": {"type": "string", "enum": ["USD", "CAD"]},
+    "occurred_at": {"type": "timestamp"},
+    "customer_reference": {"type": "string", "required": false, "nullable": true}
+  }
+}

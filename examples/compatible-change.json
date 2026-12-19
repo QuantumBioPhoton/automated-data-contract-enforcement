@@ -1,0 +1,9 @@
+{
+  "contract": "commerce.order-created",
+  "previous": "1.0.0",
+  "candidate": "1.1.0",
+  "backward_compatible": true,
+  "version_policy_passed": true,
+  "migration_required": false,
+  "findings": []
+}

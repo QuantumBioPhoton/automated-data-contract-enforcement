@@ -1,0 +1,60 @@
+{
+  "contract": "commerce.order-created",
+  "version": "1.0.0",
+  "owner": "commerce-platform",
+  "records": 4,
+  "accepted": 1,
+  "rejected": 3,
+  "violations": [
+    {
+      "row": 2,
+      "findings": [
+        {
+          "code": "DUPLICATE_KEY",
+          "path": "$[2]",
+          "message": "Duplicate business key in batch"
+        }
+      ]
+    },
+    {
+      "row": 3,
+      "findings": [
+        {
+          "code": "TYPE_MISMATCH",
+          "path": "$[3].quantity",
+          "message": "Expected integer"
+        },
+        {
+          "code": "ENUM_VIOLATION",
+          "path": "$[3].currency",
+          "message": "Value is outside the permitted set"
+        },
+        {
+          "code": "TYPE_MISMATCH",
+          "path": "$[3].occurred_at",
+          "message": "Expected timestamp"
+        },
+        {
+          "code": "UNKNOWN_FIELD",
+          "path": "$[3].unexpected",
+          "message": "Field is not declared"
+        }
+      ]
+    },
+    {
+      "row": 4,
+      "findings": [
+        {
+          "code": "MISSING_REQUIRED",
+          "path": "$[4].order_id",
+          "message": "Required field missing"
+        },
+        {
+          "code": "BELOW_MINIMUM",
+          "path": "$[4].quantity",
+          "message": "Value is below permitted minimum"
+        }
+      ]
+    }
+  ]
+}
